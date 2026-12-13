@@ -1,0 +1,7 @@
+services:
+  sigap-jkt:
+    build: .
+    container_name: sigap-jkt
+    ports:
+      - "8080:80"
+    restart: unless-stopped
