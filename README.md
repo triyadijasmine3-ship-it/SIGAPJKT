@@ -18,4 +18,4 @@ Tautan lewati ke konten, navigasi keyboard penuh (Tab, Enter, Esc), teks besar, 
 - Radar hujan: RainViewer (dalam halaman), Zoom Earth, Ventusky.
 - Riwayat: kejadian besar sebelumnya (bisa dicari) dan hujan 7 hari terakhir.
 - Evakuasi: fasilitas terdekat beserta jarak, dan tombol lokasi saya (opsional, tidak disimpan).
-
+- Sidebar kecil di sisi kiri (di ponsel: dock di bawah). Riwayat, radar, cuaca, dan aksesibilitas terbuka sebagai jendela pop-up (tutup dengan tombol Tutup atau Esc); tombol Evakuasi membuka peta evakuasi.
